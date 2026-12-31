@@ -1,0 +1,13 @@
+username;email;password;avatar;role;bio
+alejandro_admin;alex@flivis.com;Flivis2026!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;admin;Administrador principal de Flivis y amante de la ciencia ficción.
+carmen_admin;carmen@flivis.com;Flivis2026!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;admin;Curadora de cine clásico y animación japonesa.
+carlos_cine;carlos@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Fan del thriller psicológico y el cine de los 90.
+laura_films;laura@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Viendo una película cada noche antes de dormir.
+javier_scifi;javier@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Especialista en viajes en el tiempo y distopías.
+elena_drama;elena@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Apasionada del cine europeo e independiente.
+marcos_pop;marcos@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Palomitas, acción y bandas sonoras épicas.
+sofia_anime;sofia@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Studio Ghibli y Makoto Shinkai por encima de todo.
+diego_noir;diego@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Amante del cine negro, Tarantino y Scorsese.
+paula_indie;paula@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Buscando joyas ocultas en festivales.
+hugo_retro;hugo@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Nostálgico de los videoclubs de los años 80.
+natalia_terror;natalia@flivis.com;User1234!;https://res.cloudinary.com/dfnyu2etk/image/upload/v1798710909/flivis_logo_mvzico.png;user;Terror psicológico y ciencia ficción espacial.

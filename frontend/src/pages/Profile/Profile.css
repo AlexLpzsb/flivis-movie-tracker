@@ -1,0 +1,99 @@
+.profile-page {
+  padding-block: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.profile-card {
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-lg);
+}
+
+.profile-identity {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-identity-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-identity-info h1,
+.profile-email,
+.profile-bio {
+  overflow-wrap: anywhere;
+}
+
+.profile-email {
+  color: var(--color-text-muted);
+}
+
+.profile-bio {
+  margin-top: var(--spacing-xs);
+}
+
+.profile-avatar {
+  width: var(--profile-avatar-size);
+  height: var(--profile-avatar-size);
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: var(--border-width-avatar) solid var(--color-primary);
+  flex-shrink: 0;
+}
+
+.profile-avatar-fallback {
+  object-fit: contain;
+  padding: var(--spacing-sm);
+  background-color: var(--color-bg);
+}
+
+.profile-role-badge {
+  display: inline-block;
+  margin-top: var(--spacing-xs-sm);
+  font-size: var(--font-size-badge);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  padding: var(--pill-padding);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.profile-edit-box {
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.profile-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, var(--movie-form-min-col)), 1fr)
+  );
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 480px) {
+  .profile-identity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+  }
+}

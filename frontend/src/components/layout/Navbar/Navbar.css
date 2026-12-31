@@ -1,0 +1,117 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-navbar);
+  background-color: var(--color-navbar-bg);
+  -webkit-backdrop-filter: blur(var(--navbar-blur));
+  backdrop-filter: blur(var(--navbar-blur));
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--navbar-height);
+  gap: var(--spacing-md);
+}
+
+.navbar-logo {
+  width: var(--navbar-logo-size);
+  height: var(--navbar-logo-size);
+  object-fit: contain;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-brand);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: var(--letter-spacing-tight);
+  color: var(--color-primary);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.nav-link {
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-primary);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  transition: color var(--transition);
+}
+
+.navbar-user:hover {
+  color: var(--color-primary);
+}
+
+.navbar-username {
+  max-width: var(--navbar-user-max-width);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.navbar-avatar {
+  width: var(--navbar-avatar-size);
+  height: var(--navbar-avatar-size);
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: var(--border-width-thick) solid var(--color-primary);
+  flex-shrink: 0;
+}
+
+.navbar-avatar-fallback {
+  object-fit: contain;
+  padding: var(--spacing-xs);
+  background-color: var(--color-surface);
+}
+
+@media (max-width: 768px) {
+  .navbar-inner {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: var(--navbar-height);
+    padding-top: var(--spacing-sm);
+    padding-bottom: var(--spacing-sm);
+    row-gap: var(--spacing-sm);
+  }
+
+  .navbar-links {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .navbar-actions {
+    gap: var(--spacing-sm);
+  }
+}

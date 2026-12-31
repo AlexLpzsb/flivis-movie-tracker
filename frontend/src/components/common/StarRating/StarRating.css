@@ -1,0 +1,28 @@
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.star-btn {
+  font-size: var(--font-size-lg);
+  line-height: 1;
+  color: var(--color-star-empty);
+  transition:
+    transform var(--transition),
+    color var(--transition);
+  padding: 0 var(--spacing-2xs);
+}
+
+.star-btn.filled {
+  color: var(--color-primary);
+}
+
+.star-btn.interactive:hover,
+.star-btn.interactive:focus-visible {
+  transform: scale(var(--scale-star-hover));
+}
+
+.star-btn.readonly {
+  cursor: default;
+}
